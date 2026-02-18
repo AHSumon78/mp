@@ -1,0 +1,250 @@
+2025-05-19 07:12:00,477 [INFO] WebApp:194 - Connection lost
+2025-05-19 07:12:01,859 [INFO] WebApp:191 - Connection restablished
+2025-05-19 07:12:04,834 [INFO] WebApp:194 - Connection lost
+2025-05-19 07:12:05,053 [INFO] WebApp:191 - Connection restablished
+2025-05-19 08:21:52,026 [INFO] WebApp:194 - Connection lost
+2025-05-19 08:21:52,680 [INFO] WebApp:191 - Connection restablished
+2025-05-19 10:03:49,693 [INFO] WebApp:194 - Connection lost
+2025-05-19 10:03:50,191 [INFO] WebApp:191 - Connection restablished
+2025-05-19 10:03:53,157 [INFO] WebApp:194 - Connection lost
+2025-05-19 10:03:53,438 [INFO] WebApp:191 - Connection restablished
+2025-05-19 10:03:59,334 [INFO] WebApp:194 - Connection lost
+2025-05-19 10:03:59,602 [INFO] WebApp:191 - Connection restablished
+2025-05-19 10:26:45,011 [INFO] WebApp:194 - Connection lost
+2025-05-19 10:26:46,668 [INFO] WebApp:191 - Connection restablished
+2025-05-19 11:29:24,996 [INFO] WebApp:194 - Connection lost
+2025-05-19 11:29:25,571 [INFO] WebApp:191 - Connection restablished
+2025-05-19 11:29:30,813 [INFO] WebApp:194 - Connection lost
+2025-05-19 11:29:31,084 [INFO] WebApp:191 - Connection restablished
+2025-05-19 11:54:55,514 [INFO] WebApp:194 - Connection lost
+2025-05-19 11:54:59,910 [INFO] WebApp:191 - Connection restablished
+2025-05-19 11:55:19,392 [INFO] MainUpdater:2872 - connection check result : 10
+2025-05-19 11:55:19,395 [INFO] MainUpdater:2872 - connection check result : 10
+2025-05-19 11:55:19,743 [INFO] MicroXplorer:468 - Change Database Path : 
+2025-05-19 11:55:19,744 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.141
+2025-05-19 11:55:20,009 [ERROR] ProjectManagerView:395 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$9.caretUpdate(ProjectChoiceTab.java:2678) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:408) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4484) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4506) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:857) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1343) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1242) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1223) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1819) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:227) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:781) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:740) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:699) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1725) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:979) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3766) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1962) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:555) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:392) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:899) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:789) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:287) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:341) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:319) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:246) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.14.1.202504091515/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.14.1.202504091515/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.14.1.202504091515/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.14.1.202504091515/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.14.1.202504091515/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2025-05-19 11:55:20,098 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2025-05-19 11:55:20,098 [INFO] ThirdParty:873 - entering critical section [close project]
+2025-05-19 11:55:20,104 [INFO] ThirdParty:883 - exiting critical section [close project]
+2025-05-19 11:55:20,136 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-05-19 11:55:20,234 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 297742424 Bytes (874512384)
+2025-05-19 11:55:20,241 [INFO] MicroXplorer:468 - Change Database Path : 
+2025-05-19 11:55:20,242 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.141
+2025-05-19 11:55:20,242 [INFO] OpenFileManager:354 - Change cursor
+2025-05-19 11:55:20,324 [INFO] RulesReader:64 - Compatibility file has been processed (302 Rules)
+2025-05-19 11:55:20,340 [INFO] Mcu:2011 - Initializing MCU STM32F103C(8-B)Tx STM32F103C8Tx STM32F103C8T6
+2025-05-19 11:55:22,843 [INFO] Context:756 - Trying to add GPIOservice into a context  which must be forbidden
+2025-05-19 11:55:23,849 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) Pin6 (VP_RIF_VS_RIF1) cannot be retrieved for this MCU
+2025-05-19 11:55:24,714 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2025-05-19 11:55:24,715 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2025-05-19 11:55:24,715 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2025-05-19 11:55:24,715 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2025-05-19 11:55:24,715 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2025-05-19 11:55:24,747 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,748 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,749 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,749 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,750 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,750 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,750 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,750 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,751 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,751 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,751 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,751 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,751 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,752 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-05-19 11:55:24,754 [WARN] ModelPack:524 - Component already loaded: STMicroelectronics:HAL Drivers:0.0.0:STMicroelectronics:Device:STMicro_Driver:XSPI:HAL::0.0.1:HAL_XSPI
+2025-05-19 11:55:24,796 [INFO] ThirdPartyModel:298 - Start build external matchings
+2025-05-19 11:55:27,037 [INFO] ThirdPartyModel:316 - End build external matchings
+2025-05-19 11:55:27,079 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) IP (RCC) : Parameter (ADCFreqValue) has invalid value (36000000)
+2025-05-19 11:55:27,080 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) IP (RCC) : Invalid parameter (FamilyName)
+2025-05-19 11:55:27,080 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) IP (RCC) : Parameter (MCOFreq_Value) has invalid value (72000000)
+2025-05-19 11:55:27,082 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) IP (RCC) : Parameter (USBFreq_Value) has invalid value (72000000)
+2025-05-19 11:55:27,380 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 404759352 Bytes (874512384)
+2025-05-19 11:55:27,480 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2025-05-19 11:55:27,481 [INFO] ThirdParty:835 - entering critical section [change project]
+2025-05-19 11:55:27,482 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2025-05-19 11:55:27,482 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.3.0
+2025-05-19 11:55:27,482 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2025-05-19 11:55:27,482 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.8.0
+2025-05-19 11:55:27,482 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2025-05-19 11:55:27,482 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IotConnect X-CUBE-IoTC-DA16k-PMOD 1.0.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.2
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2025-05-19 11:55:27,483 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STBOX1 2.0.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.2.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2025-05-19 11:55:27,484 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2025-05-19 11:55:27,486 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2025-05-19 11:55:27,486 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2025-05-19 11:55:27,486 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2025-05-19 11:55:27,486 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2025-05-19 11:55:27,486 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2025-05-19 11:55:27,486 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.7.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.8.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.2.0
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2025-05-19 11:55:27,487 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 4.0.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.1
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.1.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :quantropi X-CUBE-qispace-sdk-base 2.0.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.0.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.1.0
+2025-05-19 11:55:27,488 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2025-05-19 11:55:27,489 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2025-05-19 11:55:27,489 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2025-05-19 11:55:27,489 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.3.0
+2025-05-19 11:55:27,489 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2025-05-19 11:55:27,489 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.3
+2025-05-19 11:55:27,491 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2025-05-19 11:55:27,492 [INFO] ThirdParty:841 - exiting critical section [change project]
+2025-05-19 11:55:27,900 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-05-19 11:55:27,919 [INFO] PinOutPanel:1589 - setPackage(STM32F103C8Tx,LQFP48)
+2025-05-19 11:55:29,038 [INFO] UtilMem:75 - Before build in PCC Used Memory: 319930120 Bytes (874512384)
+2025-05-19 11:55:29,764 [INFO] UtilMem:75 - After build in PCC Used Memory: 362923752 Bytes (874512384)
+2025-05-19 11:55:29,822 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,823 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,823 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,826 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,827 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,828 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,829 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,830 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,832 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,833 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,834 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,835 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,836 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,837 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,838 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,839 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,840 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,841 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,842 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,842 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,842 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,843 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,844 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,845 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,846 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,846 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,847 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-05-19 11:55:29,957 [INFO] CADModel:165 - CPN selected for project levelSTM32F103C8T6
+2025-05-19 11:55:29,957 [INFO] CADModel:114 - Register for checkConnection events
+2025-05-19 11:55:30,057 [INFO] OpenFileManager:385 - Restore cursor
